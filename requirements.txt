@@ -1,0 +1,7 @@
+
+torch>=2.2
+tiktoken
+matplotlib
+requests
+safetensors
+numpy<2; sys_platform == "darwin" and platform_machine == "x86_64"  # Intel Macs only

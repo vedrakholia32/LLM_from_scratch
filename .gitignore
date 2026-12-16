@@ -1,0 +1,18 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Large files: models and training data (too big for GitHub, re-created by the scripts)
+checkpoints/
+pretrained/
+data/
+*.pth
+*.safetensors
+*.part
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
